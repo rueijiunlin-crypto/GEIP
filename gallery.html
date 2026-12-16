@@ -56,8 +56,9 @@
           <a href="company-gallery.html?id=${company.id}" class="gallery-link">
             <div class="gallery-content">
               <div class="gallery-meta">
-                <span class="gallery-date">${formattedDate}</span>
-                <!--<span class="gallery-count">${company.photos.length} 張相片</span>-->
+                <span class="gallery-date">${company.dateLabel || formattedDate}</span>
+                ${company.category ? `<span class="gallery-category">${company.category}</span>` : ''}
+                
               </div>
               <h3 class="gallery-title">${company.name}</h3>
             </div>
