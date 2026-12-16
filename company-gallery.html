@@ -2,6 +2,13 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
+  <link rel="canonical" href="https://www2.nkust.edu.tw/~jcyu/geip/company-gallery.html">
+  <script>
+    // 正式網址在學校主機；若從 GitHub Pages 開啟則自動導向
+    if (location.hostname.endsWith('github.io')) {
+      location.replace('https://www2.nkust.edu.tw/~jcyu/geip/' + location.pathname.replace(/^\/GEIP\//, '') + location.search + location.hash);
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="image/brand/favicon.png" type="image/png">
   <title>企業參訪相片</title>
@@ -28,6 +35,7 @@
       </nav>
       <h1 class="page-title" id="page-title">企業參訪相片</h1>
       <p class="page-subtitle" id="page-subtitle">企業參訪活動相片集錦</p>
+      <p class="gallery-page-desc" id="page-desc"></p>
     </div>
 
     <!-- 相片輪播區塊 -->
@@ -49,6 +57,9 @@
         </button>
       </div>
     </div>
+
+    <!-- 多場次相片（企業參訪合輯用） -->
+    <div id="gallery-sections"></div>
 
     <!-- 返回按鈕 -->
     <div class="text-center mt-5">
@@ -74,46 +85,57 @@
         if (company) {
           // 更新頁面標題
           document.getElementById('company-name').textContent = company.name;
-          document.getElementById('page-title').textContent = company.name + ' 參訪相片';
-          
-          // 格式化日期
-          const date = new Date(company.date);
-          const formattedDate = date.toLocaleDateString('zh-TW', {
-            year: 'numeric',
-            month: '2-digit',
-            day: '2-digit'
-          });
-          document.getElementById('page-subtitle').textContent = `${formattedDate} 企業參訪活動`;
-          
-          // 生成輪播指示器
-          const indicators = document.getElementById('carousel-indicators');
-          const carouselInner = document.getElementById('carousel-inner');
-          
-          company.photos.forEach((photo, index) => {
-            // 創建指示器
-            const indicator = document.createElement('button');
-            indicator.type = 'button';
-            indicator.setAttribute('data-bs-target', '#companyCarousel');
-            indicator.setAttribute('data-bs-slide-to', index);
-            if (index === 0) indicator.classList.add('active');
-            indicators.appendChild(indicator);
-            
-            // 創建輪播項目
-            const carouselItem = document.createElement('div');
-            carouselItem.className = 'carousel-item';
-            if (index === 0) carouselItem.classList.add('active');
-            
-            carouselItem.innerHTML = `
-              <img src="image/gallery/${company.folder}/${photo}" 
-                   class="d-block w-100 gallery-image" 
-                   alt="${company.name} 參訪相片 ${index + 1}">
-            `;
-            
-            carouselInner.appendChild(carouselItem);
-          });
+          document.getElementById('page-title').textContent = company.name;
+
+          const fmt = d => new Date(d).toLocaleDateString('zh-TW', { year: 'numeric', month: '2-digit', day: '2-digit' });
+          document.getElementById('page-subtitle').textContent =
+            `${company.dateLabel || fmt(company.date)}　${company.category || '活動花絮'}`;
+
+          if (company.description) document.getElementById('page-desc').textContent = company.description;
+
+          if (company.sections) {
+            // 企業參訪合輯：每場參訪一個區塊，照片以格狀排列
+            document.querySelector('.gallery-carousel-container').style.display = 'none';
+            const wrap = document.getElementById('gallery-sections');
+            company.sections.forEach(sec => {
+              const block = document.createElement('section');
+              block.className = 'gallery-section';
+              block.innerHTML = `
+                <h2 class="gallery-section-title">${sec.name}<span class="gallery-section-date">${fmt(sec.date)}</span></h2>
+                ${sec.description ? `<p class="gallery-section-desc">${sec.description}</p>` : ''}
+                <div class="gallery-grid">
+                  ${sec.photos.map((p, i) => `
+                    <a href="image/gallery/${sec.folder}/${p}" target="_blank" rel="noopener">
+                      <img src="image/gallery/${sec.folder}/${p}" loading="lazy" alt="${sec.name} 相片 ${i + 1}">
+                    </a>`).join('')}
+                </div>`;
+              wrap.appendChild(block);
+            });
+          } else {
+            const indicators = document.getElementById('carousel-indicators');
+            const carouselInner = document.getElementById('carousel-inner');
+            company.photos.forEach((photo, index) => {
+              const indicator = document.createElement('button');
+              indicator.type = 'button';
+              indicator.setAttribute('data-bs-target', '#companyCarousel');
+              indicator.setAttribute('data-bs-slide-to', index);
+              if (index === 0) indicator.classList.add('active');
+              indicators.appendChild(indicator);
+
+              const carouselItem = document.createElement('div');
+              carouselItem.className = 'carousel-item';
+              if (index === 0) carouselItem.classList.add('active');
+              carouselItem.innerHTML = `
+                <img src="image/gallery/${company.folder}/${photo}"
+                     class="d-block w-100 gallery-image"
+                     alt="${company.name} 相片 ${index + 1}">
+              `;
+              carouselInner.appendChild(carouselItem);
+            });
+          }
         } else {
           // 公司不存在
-          document.getElementById('page-title').textContent = '找不到該企業';
+          document.getElementById('page-title').textContent = '找不到該活動';
           document.getElementById('page-subtitle').textContent = '請檢查連結是否正確';
         }
       })
@@ -125,7 +147,7 @@
   } else {
     // 沒有公司 ID
     document.getElementById('page-title').textContent = '參數錯誤';
-    document.getElementById('page-subtitle').textContent = '請從活動花絮頁面選擇企業';
+    document.getElementById('page-subtitle').textContent = '請從活動花絮頁面選擇活動';
   }
   </script>
 

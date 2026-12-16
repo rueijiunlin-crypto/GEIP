@@ -461,6 +461,14 @@ a:hover {
   font-size: 18px;    /* 職稱字體 */
 }
 
+/* 師資：綠工計畫授課課程 / 簡介 */
+.faculty-horizontal .courses { margin-top: 6px; font-size: 15px; color: #374151; }
+.faculty-horizontal .courses-label { font-weight: 600; color: var(--brand-green-700); }
+.faculty-horizontal .courses ul { margin: 2px 0 0; padding-left: 1.2em; }
+.faculty-horizontal .courses li { background: none; border: 0; box-shadow: none; border-radius: 0; transition: none; }
+.faculty-horizontal .courses li:hover { transform: none; box-shadow: none; }
+.faculty-horizontal .bio { margin: 6px 0 0; font-size: 15px; color: #4b5563; line-height: 1.6; }
+
 /* ========== 14) 修課規範頁面樣式 ========== */
 /* 標籤頁自定義樣式 */
 .nav-tabs .nav-link {
@@ -2002,3 +2010,15 @@ a:hover {
 .course-card a:hover {
   text-decoration: none; /* hover 時不要出現底線 */
 }
+
+/* 活動花絮：分類標籤與企業參訪合輯格狀相片 */
+.gallery-category { display:inline-block; margin-left:8px; padding:2px 10px; border-radius:999px; font-size:13px; background: var(--brand-green-700); color:#fff; }
+.gallery-section { margin: 2rem 0; }
+.gallery-section-title { font-size: 22px; font-weight: 700; color: var(--brand-green-900); border-left: 5px solid var(--brand-green-700); padding-left: 10px; margin-bottom: 12px; }
+.gallery-section-date { font-size: 15px; font-weight: 400; color: #6b7280; margin-left: 10px; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.gallery-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; transition: transform .15s ease; }
+.gallery-grid a:hover img { transform: scale(1.02); }
+.gallery-desc { margin: 6px 0 0; font-size: 15px; color: #4b5563; line-height: 1.6; }
+.gallery-page-desc { max-width: 860px; margin: 8px auto 0; font-size: 16px; color: #374151; line-height: 1.7; text-align: center; }
+.gallery-section-desc { font-size: 15px; color: #4b5563; line-height: 1.6; margin: -4px 0 12px; }
