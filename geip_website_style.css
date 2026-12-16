@@ -2019,3 +2019,6 @@ a:hover {
 .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
 .gallery-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; transition: transform .15s ease; }
 .gallery-grid a:hover img { transform: scale(1.02); }
+.gallery-desc { margin: 6px 0 0; font-size: 15px; color: #4b5563; line-height: 1.6; }
+.gallery-page-desc { max-width: 860px; margin: 8px auto 0; font-size: 16px; color: #374151; line-height: 1.7; text-align: center; }
+.gallery-section-desc { font-size: 15px; color: #4b5563; line-height: 1.6; margin: -4px 0 12px; }

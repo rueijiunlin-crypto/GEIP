@@ -28,6 +28,7 @@
       </nav>
       <h1 class="page-title" id="page-title">企業參訪相片</h1>
       <p class="page-subtitle" id="page-subtitle">企業參訪活動相片集錦</p>
+      <p class="gallery-page-desc" id="page-desc"></p>
     </div>
 
     <!-- 相片輪播區塊 -->
@@ -83,6 +84,8 @@
           document.getElementById('page-subtitle').textContent =
             `${company.dateLabel || fmt(company.date)}　${company.category || '活動花絮'}`;
 
+          if (company.description) document.getElementById('page-desc').textContent = company.description;
+
           if (company.sections) {
             // 企業參訪合輯：每場參訪一個區塊，照片以格狀排列
             document.querySelector('.gallery-carousel-container').style.display = 'none';
@@ -92,6 +95,7 @@
               block.className = 'gallery-section';
               block.innerHTML = `
                 <h2 class="gallery-section-title">${sec.name}<span class="gallery-section-date">${fmt(sec.date)}</span></h2>
+                ${sec.description ? `<p class="gallery-section-desc">${sec.description}</p>` : ''}
                 <div class="gallery-grid">
                   ${sec.photos.map((p, i) => `
                     <a href="image/gallery/${sec.folder}/${p}" target="_blank" rel="noopener">
