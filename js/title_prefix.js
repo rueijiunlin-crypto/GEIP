@@ -5,6 +5,9 @@ document.addEventListener("DOMContentLoaded", () => {
   // 取得目前 <title>
   let t = (document.title || "").trim();
 
+  // 標題已經是完整名稱（例如首頁）就不再加前綴
+  if (t.startsWith(PREFIX + "｜")) return;
+
   // 某些模板會留 "(title)"，視同沒填
   if (!t || t === "(title)") {
     const h1 = document.querySelector("h1");
