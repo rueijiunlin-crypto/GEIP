@@ -1,13 +1,13 @@
 [
   {
-    "date": "2026-12-06",
-    "title": "【活動回顧】Open LCA 軟體應用工作坊",
-    "link": "news/2026-12-05-openlca-workshop.html"
+    "date": "2026-11-12",
+    "title": "【工作坊】Open LCA 軟體應用工作坊 兩天一夜實作開跑！",
+    "link": "news/2026-11-12-openlca-workshop.html"
   },
   {
-    "date": "2026-09-04",
-    "title": "【活動回顧】示範計畫成果交流會",
-    "link": "news/2026-09-04-demo-results-exchange.html"
+    "date": "2026-07-22",
+    "title": "【活動公告】示範計畫成果交流會 報名開始！",
+    "link": "news/2026-07-22-demo-results-exchange.html"
   },
   {
     "date": "2026-07-01",
@@ -40,6 +40,11 @@
     "link": "news/2025-11-01-iso14064-training.html"
   },
   {
+    "date": "2025-09-04",
+    "title": "【講座活動】引領永續轉型與綠色工程人才新世代｜國立臺灣師範大學 葉欣誠教授",
+    "link": "newsmessage1.html"
+  },
+  {
     "date": "2025-09-01",
     "title": "【課程】114學年第一學期綠色工程導論課程介紹",
     "link": "green_engineering_intro.html"
@@ -53,10 +58,5 @@
     "date": "2025-09-01",
     "title": "【課程】114學年第一學期跨領域實務專題課程介紹",
     "link": "cross_discipline_project.html"
-  },
-  {
-    "date": "2025-09-04",
-    "title": "【講座活動】引領永續轉型與綠色工程人才新世代｜國立臺灣師範大學 葉欣誠教授",
-    "link": "newsmessage1.html"
   }
 ]
