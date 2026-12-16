@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://rueijiunlin-crypto.github.io/GEIP/sitemap.xml
+Sitemap: https://www2.nkust.edu.tw/~jcyu/geip/sitemap.xml

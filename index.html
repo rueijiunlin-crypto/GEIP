@@ -2,6 +2,12 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
+  <script>
+    // 正式網址在學校主機；若從 GitHub Pages 開啟則自動導向
+    if (location.hostname.endsWith('github.io')) {
+      location.replace('https://www2.nkust.edu.tw/~jcyu/geip/' + location.pathname.replace(/^\/GEIP\//, '') + location.search + location.hash);
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="image/brand/favicon.png" type="image/png">
   <title>首頁</title>
@@ -11,24 +17,24 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <!-- 基本 SEO -->
   <meta name="description" content="綠色工程產學共育實習學程：計畫簡介、課程資訊、跨領域專題、實習專區、教學資源與申請流程。">
-  <meta name="keywords" content="綠色工程, 實習學程, 課程資訊, 跨領域專題, 產學合作, 高科大, GEIP">
+  <meta name="keywords" content="綠色工程, 綠色工程產學共育實習學程, 綠色工程跨領域人才培育計畫, 高雄科技大學, 高科大, 淨零, 碳足跡, 生命週期評估, 跨領域實務專題, 產學合作, 實習學程, GEIP">
   <meta name="author" content="國立高雄科技大學 綠色工程產學共育實習學程">
 
   <!-- Canonical（避免重複內容） -->
-  <link rel="canonical" href="https://rueijiunlin-crypto.github.io/GEIP/">
+  <link rel="canonical" href="https://www2.nkust.edu.tw/~jcyu/geip/index.html">
 
   <!-- 社群分享 Open Graph -->
   <meta property="og:title" content="綠色工程產學共育實習學程">
   <meta property="og:description" content="提供計畫緣起、課程規劃、實習專區、合作企業與相關申請流程等資訊。">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://rueijiunlin-crypto.github.io/GEIP/">
-  <meta property="og:image" content="https://rueijiunlin-crypto.github.io/GEIP/image/banner/banner-1.jpg">
+  <meta property="og:url" content="https://www2.nkust.edu.tw/~jcyu/geip/index.html">
+  <meta property="og:image" content="https://www2.nkust.edu.tw/~jcyu/geip/image/banner/banner-1.jpg">
 
   <!-- Twitter Card（可選） -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="綠色工程產學共育實習學程">
   <meta name="twitter:description" content="提供計畫緣起、課程規劃、實習專區、合作企業與相關申請流程等資訊。">
-  <meta name="twitter:image" content="https://rueijiunlin-crypto.github.io/GEIP/image/banner/banner-1.jpg">
+  <meta name="twitter:image" content="https://www2.nkust.edu.tw/~jcyu/geip/image/banner/banner-1.jpg">
 
   <script src="js/includes.js" defer></script>
 </head>
