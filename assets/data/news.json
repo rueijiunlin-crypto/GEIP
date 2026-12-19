@@ -2,91 +2,109 @@
   {
     "date": "2026-11-12",
     "title": "【工作坊】Open LCA 軟體應用工作坊 兩天一夜實作開跑！",
-    "link": "news/2026-11-12-openlca-workshop.html"
+    "link": "news/2026-11-12-openlca-workshop.html",
+    "category": "LCA"
   },
   {
     "date": "2026-09-10",
     "title": "【學生工作坊】玩桌遊學永續！綠色工程計畫學生 SDGs 工作坊",
-    "link": "news/2026-09-10-sdgs-workshop.html"
+    "link": "news/2026-09-10-sdgs-workshop.html",
+    "category": "工坊"
   },
   {
     "date": "2026-09-01",
     "title": "【課程】115學年第一學期綠色工程導論課程介紹",
-    "link": "news/2026-09-01-green-engineering-intro-115-1.html"
+    "link": "news/2026-09-01-green-engineering-intro-115-1.html",
+    "category": "綠工"
   },
   {
     "date": "2026-07-22",
     "title": "【活動公告】示範計畫成果交流會 報名開始！",
-    "link": "news/2026-07-22-demo-results-exchange.html"
+    "link": "news/2026-07-22-demo-results-exchange.html",
+    "category": "社群"
   },
   {
     "date": "2026-07-01",
     "title": "【創客微學分】掌握綠色產業關鍵！「半導體產品碳足跡實作入門工作坊」熱烈開課！",
-    "link": "news/2026-07-01-carbon-footprint-workshop.html"
+    "link": "news/2026-07-01-carbon-footprint-workshop.html",
+    "category": "工坊"
   },
   {
     "date": "2026-06-30",
     "title": "半導體製程 × 碳足跡計算 三天兩夜實戰工作坊",
-    "link": "news/2026-06-30-semiconductor-carbon-workshop.html"
+    "link": "news/2026-06-30-semiconductor-carbon-workshop.html",
+    "category": "工坊"
   },
   {
     "date": "2026-05-20",
     "title": "【計畫活動】綠色工程跨領域人才培育計畫 成果展暨師資共識營",
-    "link": "news/2026-05-20-national-showcase.html"
+    "link": "news/2026-05-20-national-showcase.html",
+    "category": "社群"
   },
   {
     "date": "2026-05-11",
     "title": "【學程申請】綠色工程學程修習申請開跑，已修課同學可接續申請證書！",
-    "link": "news/2026-05-11-program-application.html"
+    "link": "news/2026-05-11-program-application.html",
+    "category": "學程與專題"
   },
   {
     "date": "2026-05-07",
     "title": "【跨領域實務專題】課程招生：企業碳排放熱點分析與減量策略實務",
-    "link": "news/2026-05-07-cross-discipline-project-recruit.html"
+    "link": "news/2026-05-07-cross-discipline-project-recruit.html",
+    "category": "學程與專題"
   },
   {
     "date": "2026-04-15",
     "title": "綠色工程新教案：從企業碳排熱點到跨領域專題實踐",
-    "link": "news/2026-04-15-pbl-workshop.html"
+    "link": "news/2026-04-15-pbl-workshop.html",
+    "category": "社群"
   },
   {
     "date": "2026-04-05",
     "title": "【綠色工程數位教材師資培訓工作坊】八套單元模組 × 導入永續教學 × 培育綠色工程人才",
-    "link": "news/2026-04-05-green-engineering-teacher-workshop.html"
+    "link": "news/2026-04-05-green-engineering-teacher-workshop.html",
+    "category": "社群"
   },
   {
     "date": "2026-02-12",
     "title": "【創客微學分】淨零轉型雙主題：半導體製程碳盤查 × 綠色能源兩大實務工作坊熱烈報名中！",
-    "link": "news/2026-02-12-maker-credit-dual-workshops.html"
+    "link": "news/2026-02-12-maker-credit-dual-workshops.html",
+    "category": "工坊"
   },
   {
     "date": "2025-11-20",
     "title": "【綠色工程專題實務工作坊】報名開始囉！",
-    "link": "news/2025-11-20-green-engineering-practical-workshop.html"
+    "link": "news/2025-11-20-green-engineering-practical-workshop.html",
+    "category": "工坊"
   },
   {
     "date": "2025-11-01",
     "title": "【ISO 14064-1 組織層級溫室氣體主任查證員】國際證照培訓班",
-    "link": "news/2025-11-01-iso14064-training.html"
+    "link": "news/2025-11-01-iso14064-training.html",
+    "category": "工坊"
   },
   {
     "date": "2025-09-04",
     "title": "【講座活動】引領永續轉型與綠色工程人才新世代｜國立臺灣師範大學 葉欣誠教授",
-    "link": "newsmessage1.html"
+    "link": "newsmessage1.html",
+    "category": "綠工"
   },
   {
     "date": "2025-09-01",
     "title": "【課程】114學年第一學期綠色工程導論課程介紹",
-    "link": "green_engineering_intro.html"
+    "link": "green_engineering_intro.html",
+    "category": "綠工"
   },
   {
     "date": "2025-09-01",
     "title": "【課程】114學年第一學期碳足跡生命週期評估課程介紹",
-    "link": "carbon_footprint_lca.html"
+    "link": "carbon_footprint_lca.html",
+    "category": "LCA"
   },
   {
     "date": "2025-09-01",
     "title": "【課程】114學年第一學期跨領域實務專題課程介紹",
-    "link": "cross_discipline_project.html"
+    "link": "cross_discipline_project.html",
+    "category": "學程與專題"
   }
 ]
