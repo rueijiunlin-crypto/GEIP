@@ -31,6 +31,7 @@
   <meta name="twitter:image" content="https://www2.nkust.edu.tw/~jcyu/geip/image/banner/banner-1.jpg">
 
   <script src="js/includes.js" defer></script>
+  <script src="js/news-filter.js"></script>
 </head>
 <body>
 
@@ -150,8 +151,12 @@
       // 按日期排序（最新的在前）
       data.sort((a, b) => new Date(b.date) - new Date(a.date));
       
-      // 只顯示前3筆
-      data.slice(0, 3).forEach(item => {
+      // 只顯示近兩個月內的前 3 筆，較舊的公告放在活動紀錄頁
+      const recent = data.filter(item => GEIP_NEWS.isRecent(item));
+      if (recent.length === 0) {
+        newsList.innerHTML = '<p class="text-center text-muted">近兩個月沒有新公告，歷次活動請見<a href="activities.html">活動紀錄</a>。</p>';
+      }
+      recent.slice(0, 3).forEach(item => {
         // 解析標題中的分類
         let category = '';
         let title = item.title;
